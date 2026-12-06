@@ -1,0 +1,3 @@
+const input = `[oct] [1->9] [*9] [*5] [/3] [6] [bksp] [9] [0->2]`;
+
+export default input;
