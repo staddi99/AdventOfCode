@@ -8,7 +8,7 @@
 
 ## Days
 
-*  [❌ Day 1: Dusty Shed]()
+*  [✅ Day 1: Dusty Shed](day_1/)
 *  [❌ Day 2: Fulminating Farmland]()
 *  [❌ Day 3: Foggy Forest]()
 *  [❌ Day 4: Perilous Pier]()
