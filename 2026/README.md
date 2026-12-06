@@ -10,7 +10,7 @@
 
 *  [✅ Day 1: Dusty Shed](day_1/)
 *  [✅ Day 2: Fulminating Farmland](day_2/)
-*  [❌ Day 3: Foggy Forest]()
+*  [✅ Day 3: Foggy Forest](day_3/)
 *  [❌ Day 4: Perilous Pier]()
 *  [❌ Day 5: Rhythmic Factory]()
 *  [❌ Day 6: Obscured Airfield]()
